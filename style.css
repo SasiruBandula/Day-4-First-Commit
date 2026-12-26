@@ -1,0 +1,183 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #17143b, #33216a, #6c3292);
+    padding: 40px 8%;
+    color: white;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 65px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff80c8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff80c8;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #ff80c8;
+}
+
+.hero p {
+    color: #d5cde9;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* SOCIAL MEDIA GRID */
+
+.social-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* APPLICATION CARDS */
+
+.social-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    color: #25213d;
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.social-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.social-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.social-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.social-card p {
+    font-size: 12px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-card a {
+    display: inline-block;
+    background: #6c3292;
+    color: white;
+    text-decoration: none;
+    padding: 9px 23px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.social-card a:hover {
+    background: #ff55a9;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 65px;
+    color: #d5cde9;
+    font-size: 13px;
+}
+
+footer span {
+    color: #ff80c8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .social-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 5%;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .social-container {
+        grid-template-columns: 1fr;
+    }
+
+}
